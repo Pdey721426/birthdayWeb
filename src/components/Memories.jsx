@@ -3,19 +3,19 @@ import { Heart, Camera } from 'lucide-react'
 
 const memories = [
   {
-    image: '/birthday-surprise/images/photo1.jpeg',
+    image: '/images/photo1.jpeg',
     title: 'Your Beautiful Smile',
     description: 'Never stop smiling. It makes everything brighter.',
     rotate: -3
   },
   {
-    image: '/birthday-surprise/images/photo2.jpeg',
+    image: '/images/photo2.jpeg',
     title: 'Beautiful Moments',
     description: 'Some moments deserve to be remembered forever.',
     rotate: 3
   },
   {
-    image: '/birthday-surprise/images/photo3.jpeg',
+    image: '/images/photo3.jpeg',
     title: 'Simply Special',
     description: 'You are one of those people who make life beautiful.',
     rotate: -2
