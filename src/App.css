@@ -1,0 +1,526 @@
+:root {
+  --pink: #ec91b1;
+  --dark-pink: #cf638c;
+  --light-pink: #fff0f5;
+  --lavender: #e8ddf5;
+  --cream: #fff8e9;
+  --text: #684858;
+  --heading: #75445e;
+}
+
+main {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 10% 10%, #ffe0eb 0, transparent 30%),
+    radial-gradient(circle at 90% 40%, #eee1ff 0, transparent 30%),
+    #fff9fb;
+}
+
+.background-decoration {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.background-decoration span {
+  position: absolute;
+  color: #ec91b1;
+  opacity: 0.2;
+  font-size: 35px;
+  animation: float 9s infinite ease-in-out;
+}
+
+.background-decoration span:nth-child(1) {
+  top: 10%;
+  left: 5%;
+}
+
+.background-decoration span:nth-child(2) {
+  top: 35%;
+  right: 8%;
+  animation-delay: 2s;
+}
+
+.background-decoration span:nth-child(3) {
+  top: 70%;
+  left: 8%;
+  animation-delay: 4s;
+}
+
+.background-decoration span:nth-child(4) {
+  top: 80%;
+  right: 10%;
+  animation-delay: 1s;
+}
+
+.background-decoration span:nth-child(5) {
+  top: 55%;
+  left: 50%;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0);
+  }
+  50% {
+    transform: translateY(-30px) rotate(20deg);
+  }
+}
+
+/* Common */
+
+section {
+  position: relative;
+  z-index: 1;
+}
+
+.small-heading {
+  color: var(--dark-pink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--heading);
+}
+
+h1 span, h2 span {
+  color: var(--dark-pink);
+}
+
+.primary-button {
+  border: none;
+  border-radius: 50px;
+  padding: 16px 30px;
+  background: linear-gradient(135deg, #ec91b1, #c99ce5);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 8px 25px #df8eaf55;
+  transition: 0.3s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #df8eaf80;
+}
+
+.primary-button span {
+  margin-left: 10px;
+}
+
+/* Welcome */
+
+.welcome-section {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  padding: 65px 35px;
+  border: 1px solid #f5d4e2;
+  border-radius: 35px;
+  background: #ffffffb8;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 70px #d98bab20;
+}
+
+.welcome-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 25px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 25px;
+  background: #fce1eb;
+  color: #d66b96;
+}
+
+.sparkle-icon {
+  color: #d49adf;
+  margin-bottom: 15px;
+}
+
+.welcome-card h1 {
+  font-size: clamp(42px, 8vw, 68px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.welcome-description {
+  max-width: 410px;
+  margin: 0 auto 30px;
+  line-height: 1.9;
+  font-size: 15px;
+  color: #886879;
+}
+
+.heart-decoration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: #e88eac;
+  margin-bottom: 30px;
+}
+
+.bottom-note {
+  font-size: 12px;
+  margin-top: 25px;
+  color: #b38c9e;
+}
+
+/* Memories */
+
+.memories-section {
+  padding: 110px 25px;
+  text-align: center;
+}
+
+.section-heading {
+  margin-bottom: 65px;
+}
+
+.section-heading > svg {
+  color: #dc85a8;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-size: clamp(35px, 6vw, 52px);
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.section-heading > p:last-child {
+  color: #9a7888;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.memory-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+}
+
+.memory-card {
+  background: white;
+  border-radius: 15px;
+  padding: 12px 12px 22px;
+  box-shadow: 0 15px 45px #bd8ba41c;
+  border: 1px solid #f8e1eb;
+  transition: 0.3s;
+}
+
+.memory-image {
+  height: 300px;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #fce4ed;
+}
+
+.memory-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.memory-card:hover img {
+  transform: scale(1.08);
+}
+
+.memory-content {
+  padding: 18px 5px 0;
+}
+
+.memory-content h3 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.memory-content p {
+  font-size: 12px;
+  color: #997b89;
+  line-height: 1.7;
+}
+
+.memory-footer {
+  margin-top: 55px;
+  color: #bd829c;
+  font-size: 14px;
+}
+
+/* Birthday message */
+
+.message-section {
+  padding: 90px 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.message-card {
+  width: 100%;
+  max-width: 750px;
+  padding: 65px 55px;
+  text-align: center;
+  background: linear-gradient(145deg, #fff0f5, #f4eaff);
+  border: 1px solid #f2d9e8;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px #c99ce526;
+}
+
+.message-star {
+  color: #d59adf;
+  margin-bottom: 20px;
+}
+
+.message-card h2 {
+  font-size: clamp(35px, 6vw, 48px);
+  line-height: 1.3;
+}
+
+.message-divider {
+  color: #dc86a7;
+  font-size: 28px;
+  margin: 25px 0;
+}
+
+.birthday-letter {
+  color: #806477;
+  font-size: 15px;
+  line-height: 2.1;
+  text-align: center;
+}
+
+.message-signature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 35px;
+  color: #cf7198;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+/* Final surprise */
+
+.final-section {
+  min-height: 100svh;
+  padding: 110px 25px 70px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.final-section > div {
+  width: 100%;
+}
+
+.final-gift {
+  color: #d58bad;
+  margin-bottom: 20px;
+}
+
+.final-section h2 {
+  font-size: clamp(35px, 6vw, 50px);
+  line-height: 1.35;
+}
+
+.cake-container {
+  width: 200px;
+  margin: 75px auto 45px;
+  position: relative;
+}
+
+.cake-top {
+  height: 65px;
+  width: 180px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #ffc4d6;
+  position: relative;
+  z-index: 2;
+}
+
+.cake-body {
+  height: 90px;
+  background: linear-gradient(90deg, #ed9fbc, #f8c4d6);
+  border-radius: 10px 10px 25px 25px;
+  margin-top: -22px;
+  position: relative;
+  z-index: 1;
+}
+
+.cake-cream {
+  color: white;
+  font-size: 25px;
+  padding-top: 35px;
+  letter-spacing: 8px;
+}
+
+.cake-base {
+  width: 200px;
+  height: 25px;
+  border-radius: 50%;
+  background: #d9789e;
+  margin-top: -10px;
+}
+
+.cake-candle {
+  position: absolute;
+  top: -55px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.candle-stick {
+  height: 55px;
+  width: 9px;
+  border-radius: 5px;
+  background: repeating-linear-gradient(
+    45deg,
+    #fff,
+    #fff 5px,
+    #d79ce2 5px,
+    #d79ce2 10px
+  );
+}
+
+.flame {
+  width: 17px;
+  height: 25px;
+  background: #ffb52e;
+  border-radius: 50% 50% 50% 50%;
+  margin: 0 auto 3px;
+  box-shadow: 0 0 25px #ffad36;
+}
+
+.celebration-message {
+  color: #ce7298;
+  margin: 20px 0;
+}
+
+.celebration-message h3 {
+  font-size: 28px;
+  margin: 15px 0;
+}
+
+.celebration-message p {
+  color: #987789;
+}
+
+.final-footer {
+  margin-top: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #cf7b9f;
+}
+
+.final-footer p {
+  font-size: 13px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+  .welcome-card {
+    padding: 55px 22px;
+    border-radius: 25px;
+  }
+
+  .memory-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    gap: 35px;
+  }
+
+  .memory-image {
+    height: 350px;
+  }
+
+  .memories-section {
+    padding: 85px 22px;
+  }
+
+  .message-section {
+    padding: 65px 18px;
+  }
+
+  .message-card {
+    padding: 50px 25px;
+    border-radius: 25px;
+  }
+
+  .birthday-letter {
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  .final-section {
+    padding: 85px 20px 60px;
+  }
+}
+
+@media (max-width: 380px) {
+  .welcome-card {
+    padding: 45px 17px;
+  }
+
+  .welcome-card h1 {
+    font-size: 39px;
+  }
+
+  .welcome-description {
+    font-size: 13px;
+  }
+
+  .memory-image {
+    height: 290px;
+  }
+
+  .message-card {
+    padding: 40px 18px;
+  }
+
+  .final-footer {
+    gap: 6px;
+  }
+
+  .final-footer p {
+    font-size: 11px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
