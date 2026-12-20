@@ -28,7 +28,7 @@ function Welcome({ onStart }) {
         <p className="small-heading">A LITTLE SURPRISE FOR YOU</p>
 
         <h1>
-        Tanuja <span className="text-[30px] ml-4">(Kochi)</span>,
+        Tanuja <span className="text-[20px !important] ml-4">(Kochi)</span>,
           <br />
           <span>It's Your Day!</span>
         </h1>
